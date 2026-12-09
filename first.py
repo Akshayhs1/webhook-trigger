@@ -1,1 +1,1 @@
-print("vvce mysu")
+print("vvce ")
