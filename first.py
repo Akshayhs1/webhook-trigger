@@ -1,1 +1,1 @@
-print("akshay hs")
+print("akshay")
